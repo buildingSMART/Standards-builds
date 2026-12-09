@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>8.15.3.17 IfcProfileDef - IFC 4.4.0.0 Documentation</title>
+<title>8.15.3.17 IfcProfileDef - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.15.3.17 <a href="IfcProfileDef.html">IfcProfileDef</a></h1>
+<h1>8.15.3.17 IfcProfileDef</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -513,7 +514,7 @@
 </div>
 </aside>
 <div class="mvd search-skip" title="Included in Body SweptSolid PolyCurve Geometry, IfcArbitraryClosedProfileDef, IfcArbitraryProfileDefWithVoids, IfcMaterialProfile.Profile, Reference SweptSolid PolyCurve Geometry">RV ⓘ</div>
-<div class="mvd search-skip" title="Included in Body SectionedSolidHorizontal, Body SweptSolid PolyCurve Geometry, IfcArbitraryClosedProfileDef, IfcArbitraryProfileDefWithVoids, IfcOpenCrossProfileDef, IfcSectionedSurface.CrossSections, Reference SweptSolid PolyCurve Geometry, Surface Sectioned Geometry">AbV ⓘ</div>
+<div class="mvd search-skip" title="Included in Body SectionedSolidHorizontal, Body SweptSolid PolyCurve Geometry, IfcArbitraryClosedProfileDef, IfcArbitraryProfileDefWithVoids, IfcMaterialProfile.Profile, IfcOpenCrossProfileDef, Reference SweptSolid PolyCurve Geometry, Surface Sectioned Geometry">AbV ⓘ</div>
 <h2><a class="anchor" id="8.15.3.17.1-Semantic-definition"></a>
     8.15.3.17.1 Semantic definition
 <a class="link" href="#8.15.3.17.1-Semantic-definition"><i data-feather="link"></i></a></h2>
@@ -525,9 +526,7 @@
 <li>Derived profiles, based on a transformation of a parent profile, are also part of the profile definitions available.</li>
 <li>In addition composite profiles can be defined, which include two or more profile definitions to define the resulting profile.</li>
 </ul>
-<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC1.5, the capabilities have been extended in IFC2x. Profiles can now support swept surfaces and swept area solids with inner boundaries. It had been renamed from IfcAttDrivenProfileDef.</aside>
-<p>{ .change-ifc2x4}</p>
-<aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> Changed from ABSTRACT to non-abstract for uses which do not require an explicitly defined geometry. Added inverse attributes <em>HasProperties</em> and <em>HasExternalReference</em>.</aside>
+<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC1.5, the capabilities have been extended in IFC2x. Profiles can now support swept surfaces and swept area solids with inner boundaries. It had been renamed from IfcAttDrivenProfileDef.</aside><aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> Changed from ABSTRACT to non-abstract for uses which do not require an explicitly defined geometry. Added inverse attributes <em>HasProperties</em> and <em>HasExternalReference</em>.</aside>
 <p><strong>Use in material association</strong></p>
 <p>Beams, columns, and similarly shaped building elements and their type objects may be associated with a section profile definition, combined with material definition, by means of <em><a href="IfcRelAssociatesMaterial.html">IfcRelAssociatesMaterial</a></em> together with <em><a href="IfcMaterialProfileSet.html">IfcMaterialProfileSet</a></em> and <em><a href="IfcMaterialProfileSetUsage.html">IfcMaterialProfileSetUsage</a></em>. This way, building elements and element types with same section and material can share a common section profile definition and association.</p>
 <p>The profile definition in material association is required to be consistent with shape representations of the respective building elements.</p>
@@ -608,6 +607,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.15.3.17.3-Attributes"></a>
     8.15.3.17.3 Attributes
 <a class="link" href="#8.15.3.17.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -753,18 +759,18 @@
     8.15.3.17.6 Formal representation
 <a class="link" href="#8.15.3.17.6-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcProfileDef.html"><span class="tok-nc">IfcProfileDef</span></a>
-<span class="tok-k">SUPERTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><span class="tok-nb">ONEOF</span>
-<span class="tok-p">(</span><a href="IfcArbitraryClosedProfileDef.html"><span class="tok-nc">IfcArbitraryClosedProfileDef</span></a>
-<span class="tok-p">,</span><a href="IfcArbitraryOpenProfileDef.html"><span class="tok-nc">IfcArbitraryOpenProfileDef</span></a>
-<span class="tok-p">,</span><a href="IfcCompositeProfileDef.html"><span class="tok-nc">IfcCompositeProfileDef</span></a>
-<span class="tok-p">,</span><a href="IfcDerivedProfileDef.html"><span class="tok-nc">IfcDerivedProfileDef</span></a>
-<span class="tok-p">,</span><a href="IfcOpenCrossProfileDef.html"><span class="tok-nc">IfcOpenCrossProfileDef</span></a>
-<span class="tok-p">,</span><a href="IfcParameterizedProfileDef.html"><span class="tok-nc">IfcParameterizedProfileDef</span></a><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">ProfileType</span> <span class="tok-o">:</span> <a href="IfcProfileTypeEnum.html"><span class="tok-nc">IfcProfileTypeEnum</span></a><span class="tok-p">;</span>
-<span class="tok-n">ProfileName</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLabel.html"><span class="tok-nc">IfcLabel</span></a><span class="tok-p">;</span>
-<span class="tok-k">INVERSE</span>
-<span class="tok-n">HasExternalReference</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcExternalReferenceRelationship.html"><span class="tok-nc">IfcExternalReferenceRelationship</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatedResourceObjects</span><span class="tok-p">;</span>
-<span class="tok-n">HasProperties</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcProfileProperties.html"><span class="tok-nc">IfcProfileProperties</span></a> <span class="tok-k">FOR</span> <span class="tok-n">ProfileDefinition</span><span class="tok-p">;</span>
+ <span class="tok-k">SUPERTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><span class="tok-nb">ONEOF</span>
+	<span class="tok-p">(</span><a href="IfcArbitraryClosedProfileDef.html"><span class="tok-nc">IfcArbitraryClosedProfileDef</span></a>
+	<span class="tok-p">,</span><a href="IfcArbitraryOpenProfileDef.html"><span class="tok-nc">IfcArbitraryOpenProfileDef</span></a>
+	<span class="tok-p">,</span><a href="IfcCompositeProfileDef.html"><span class="tok-nc">IfcCompositeProfileDef</span></a>
+	<span class="tok-p">,</span><a href="IfcDerivedProfileDef.html"><span class="tok-nc">IfcDerivedProfileDef</span></a>
+	<span class="tok-p">,</span><a href="IfcOpenCrossProfileDef.html"><span class="tok-nc">IfcOpenCrossProfileDef</span></a>
+	<span class="tok-p">,</span><a href="IfcParameterizedProfileDef.html"><span class="tok-nc">IfcParameterizedProfileDef</span></a><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">ProfileType</span> <span class="tok-o">:</span> <a href="IfcProfileTypeEnum.html"><span class="tok-nc">IfcProfileTypeEnum</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ProfileName</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLabel.html"><span class="tok-nc">IfcLabel</span></a><span class="tok-p">;</span>
+ <span class="tok-k">INVERSE</span>
+	<span class="tok-n">HasExternalReference</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcExternalReferenceRelationship.html"><span class="tok-nc">IfcExternalReferenceRelationship</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatedResourceObjects</span><span class="tok-p">;</span>
+	<span class="tok-n">HasProperties</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcProfileProperties.html"><span class="tok-nc">IfcProfileProperties</span></a> <span class="tok-k">FOR</span> <span class="tok-n">ProfileDefinition</span><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.15.3.17.7-References"></a>
     8.15.3.17.7 References
@@ -799,25 +805,9 @@
 </p>
 <p>
 <small>
-<span id="contributors">4 contributor(s):
-<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="luz paz" class="contributor-icon" src="https://github.com/luzpaz.png?size=32" title="luz paz"/> </span><br/>
-<span id="last-change">Last change: <em>Improve definition split (#876)
-
-* bring back headers
-
-headers were previously removed by mistake, now bringing them back
-
-* add new lines and rename the tag
-
-add the word 'short' in it
-
-* unify newlines
-
-make exactly one newline before and two after the tag
-
-* resolving typos
-
-Because bringing back headers required to go back in time to previous version, I'm now re-resolving the issues: #861, #860, #856</em> by ArturTomczak on 2024-07-16T16:07:28+02:00</span>
+<span id="contributors">5 contributor(s):
+<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="luz paz" class="contributor-icon" src="https://github.com/luzpaz.png?size=32" title="luz paz"/> </span><br/>
+<span id="last-change">Last change: <em>Remove curly brace tags</em> by Thomas Krijnen on 2026-09-24T10:05:46+02:00</span>
 </small>
 </p>
 <p>

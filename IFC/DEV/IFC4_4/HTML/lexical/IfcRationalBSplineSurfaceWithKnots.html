@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>8.9.3.54 IfcRationalBSplineSurfaceWithKnots - IFC 4.4.0.0 Documentation</title>
+<title>8.9.3.54 IfcRationalBSplineSurfaceWithKnots - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.9.3.54 <a href="IfcRationalBSplineSurfaceWithKnots.html">IfcRationalBSplineSurfaceWithKnots</a></h1>
+<h1>8.9.3.54 IfcRationalBSplineSurfaceWithKnots</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -600,6 +601,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.9.3.54.3-Attributes"></a>
     8.9.3.54.3 Attributes
 <a class="link" href="#8.9.3.54.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -936,7 +944,7 @@
 <tr>
 <td colspan="2">
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-p">(</span><span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-n">WeightsData</span><span class="tok-p">)</span> <span class="tok-o">=</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcBSplineSurface.html"><span class="tok-nc">IfcBSplineSurface</span></a><span class="tok-p">.</span><span class="tok-n">ControlPointsList</span><span class="tok-p">)</span><span class="tok-p">)</span>
-<span class="tok-nb">AND</span>
+<span class="tok-nb">AND</span> 
 <span class="tok-p">(</span><span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-n">WeightsData</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span> <span class="tok-o">=</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcBSplineSurface.html"><span class="tok-nc">IfcBSplineSurface</span></a><span class="tok-p">.</span><span class="tok-n">ControlPointsList</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span></code></pre>
 </td>
 </tr>
@@ -957,15 +965,15 @@
     8.9.3.54.5 Formal representation
 <a class="link" href="#8.9.3.54.5-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcRationalBSplineSurfaceWithKnots.html"><span class="tok-nc">IfcRationalBSplineSurfaceWithKnots</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcBSplineSurfaceWithKnots.html"><span class="tok-nc">IfcBSplineSurfaceWithKnots</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">WeightsData</span> <span class="tok-o">:</span> <span class="tok-nb">LIST</span> <span class="tok-p">[</span><span class="tok-m">2</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <span class="tok-nb">LIST</span> <span class="tok-p">[</span><span class="tok-m">2</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcReal.html"><span class="tok-nc">IfcReal</span></a><span class="tok-p">;</span>
-<span class="tok-k">DERIVE</span>
-<span class="tok-n">Weights</span> <span class="tok-o">:</span> <span class="tok-nb">ARRAY</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-n">UUpper</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <span class="tok-nb">ARRAY</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-n">VUpper</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcReal.html"><span class="tok-nc">IfcReal</span></a> <span class="tok-o">:=</span> <a href="IfcMakeArrayOfArray.html"><span class="tok-nc">IfcMakeArrayOfArray</span></a><span class="tok-p">(</span><span class="tok-n">WeightsData</span><span class="tok-p">,</span><span class="tok-m">0</span><span class="tok-p">,</span><span class="tok-n">UUpper</span><span class="tok-p">,</span><span class="tok-m">0</span><span class="tok-p">,</span><span class="tok-n">VUpper</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-k">WHERE</span>
-<span class="tok-n">CorrespondingWeightsDataLists</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-n">WeightsData</span><span class="tok-p">)</span> <span class="tok-o">=</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcBSplineSurface.html"><span class="tok-nc">IfcBSplineSurface</span></a><span class="tok-p">.</span><span class="tok-n">ControlPointsList</span><span class="tok-p">)</span><span class="tok-p">)</span>
-<span class="tok-nb">AND</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcBSplineSurfaceWithKnots.html"><span class="tok-nc">IfcBSplineSurfaceWithKnots</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">WeightsData</span> <span class="tok-o">:</span> <span class="tok-nb">LIST</span> <span class="tok-p">[</span><span class="tok-m">2</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <span class="tok-nb">LIST</span> <span class="tok-p">[</span><span class="tok-m">2</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcReal.html"><span class="tok-nc">IfcReal</span></a><span class="tok-p">;</span>
+ <span class="tok-k">DERIVE</span>
+	<span class="tok-n">Weights</span> <span class="tok-o">:</span> <span class="tok-nb">ARRAY</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-n">UUpper</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <span class="tok-nb">ARRAY</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-n">VUpper</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcReal.html"><span class="tok-nc">IfcReal</span></a> <span class="tok-o">:=</span> <a href="IfcMakeArrayOfArray.html"><span class="tok-nc">IfcMakeArrayOfArray</span></a><span class="tok-p">(</span><span class="tok-n">WeightsData</span><span class="tok-p">,</span><span class="tok-m">0</span><span class="tok-p">,</span><span class="tok-n">UUpper</span><span class="tok-p">,</span><span class="tok-m">0</span><span class="tok-p">,</span><span class="tok-n">VUpper</span><span class="tok-p">)</span><span class="tok-p">;</span>
+ <span class="tok-k">WHERE</span>
+	<span class="tok-n">CorrespondingWeightsDataLists</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-n">WeightsData</span><span class="tok-p">)</span> <span class="tok-o">=</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcBSplineSurface.html"><span class="tok-nc">IfcBSplineSurface</span></a><span class="tok-p">.</span><span class="tok-n">ControlPointsList</span><span class="tok-p">)</span><span class="tok-p">)</span>
+<span class="tok-nb">AND</span> 
 <span class="tok-p">(</span><span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-n">WeightsData</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span> <span class="tok-o">=</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcBSplineSurface.html"><span class="tok-nc">IfcBSplineSurface</span></a><span class="tok-p">.</span><span class="tok-n">ControlPointsList</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">WeightValuesGreaterZero</span> <span class="tok-o">:</span> <a href="IfcSurfaceWeightsPositive.html"><span class="tok-nc">IfcSurfaceWeightsPositive</span></a><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">WeightValuesGreaterZero</span> <span class="tok-o">:</span> <a href="IfcSurfaceWeightsPositive.html"><span class="tok-nc">IfcSurfaceWeightsPositive</span></a><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-p">)</span><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.9.3.54.6-References"></a>
     8.9.3.54.6 References

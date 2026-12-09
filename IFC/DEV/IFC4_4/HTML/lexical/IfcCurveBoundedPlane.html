@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>8.9.3.26 IfcCurveBoundedPlane - IFC 4.4.0.0 Documentation</title>
+<title>8.9.3.26 IfcCurveBoundedPlane - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.9.3.26 <a href="IfcCurveBoundedPlane.html">IfcCurveBoundedPlane</a></h1>
+<h1>8.9.3.26 IfcCurveBoundedPlane</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -519,9 +520,7 @@
 <p>The <em><a href="IfcCurveBoundedPlane.html">IfcCurveBoundedPlane</a></em> is a parametric planar surface with curved boundaries defined by one or more boundary curves. The bounded plane is defined to be the portion of the basis surface in the direction of N x T from any point on the boundary, where N is the surface normal and T the boundary curve tangent vector at this point. The region so defined shall be arcwise connected.</p>
 <!-- end of short definition -->
 <p>The <em>BasisSurface</em> is an <em><a href="IfcPlane.html">IfcPlane</a></em> that establishes the position coordinate system by <em>SELF\<a href="IfcElementarySurface.html">IfcElementarySurface</a>.Position</em>. The <em>OuterBoundary</em> and the <em>InnerBoundaries</em> (if provided) shall lie on the surface of <em><a href="IfcPlane.html">IfcPlane</a></em>. The outer and inner boundary curves shall be defined using the <em>u</em>, and <em>v</em> values provided by parameterization of the <em>BasisSurface</em> as their <em>x</em>, and <em>y</em> coordinate values.</p>
-<aside class="aside-note"><mark>NOTE</mark> Entity defined in analogy to <strong>curve_bounded_surface</strong> defined in ISO 10303-42.</aside><aside class="aside-history"><mark>HISTORY</mark> New entity in IFC1.5</aside>
-<p>{ .change-ifc2x}</p>
-<aside class="aside-ifc2x"><mark>IFC2x-CHANGE</mark> The data type of the attribute <em>OuterBoundary</em> and <em>InnerBoundaries</em> has been changed from <em>Ifc2DCompositeCurve</em> to supertype <em><a href="IfcCurve.html">IfcCurve</a></em>.</aside>
+<aside class="aside-note"><mark>NOTE</mark> Entity defined in analogy to <strong>curve_bounded_surface</strong> defined in ISO 10303-42.</aside><aside class="aside-history"><mark>HISTORY</mark> New entity in IFC1.5</aside><aside class="aside-ifc2x"><mark>IFC2x-CHANGE</mark> The data type of the attribute <em>OuterBoundary</em> and <em>InnerBoundaries</em> has been changed from <em>Ifc2DCompositeCurve</em> to supertype <em><a href="IfcCurve.html">IfcCurve</a></em>.</aside>
 <h2><a class="anchor" id="8.9.3.26.2-Entity-inheritance"></a>
     8.9.3.26.2 Entity inheritance
 <a class="link" href="#8.9.3.26.2-Entity-inheritance"><i data-feather="link"></i></a></h2>
@@ -590,6 +589,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.9.3.26.3-Attributes"></a>
     8.9.3.26.3 Attributes
 <a class="link" href="#8.9.3.26.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -713,10 +719,10 @@
     8.9.3.26.4 Formal representation
 <a class="link" href="#8.9.3.26.4-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcCurveBoundedPlane.html"><span class="tok-nc">IfcCurveBoundedPlane</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcBoundedSurface.html"><span class="tok-nc">IfcBoundedSurface</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">BasisSurface</span> <span class="tok-o">:</span> <a href="IfcPlane.html"><span class="tok-nc">IfcPlane</span></a><span class="tok-p">;</span>
-<span class="tok-n">OuterBoundary</span> <span class="tok-o">:</span> <a href="IfcCurve.html"><span class="tok-nc">IfcCurve</span></a><span class="tok-p">;</span>
-<span class="tok-n">InnerBoundaries</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcCurve.html"><span class="tok-nc">IfcCurve</span></a><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcBoundedSurface.html"><span class="tok-nc">IfcBoundedSurface</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">BasisSurface</span> <span class="tok-o">:</span> <a href="IfcPlane.html"><span class="tok-nc">IfcPlane</span></a><span class="tok-p">;</span>
+	<span class="tok-n">OuterBoundary</span> <span class="tok-o">:</span> <a href="IfcCurve.html"><span class="tok-nc">IfcCurve</span></a><span class="tok-p">;</span>
+	<span class="tok-n">InnerBoundaries</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcCurve.html"><span class="tok-nc">IfcCurve</span></a><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.9.3.26.5-References"></a>
     8.9.3.26.5 References
@@ -734,7 +740,7 @@
 <small>
 <span id="contributors">4 contributor(s):
 <img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/> </span><br/>
-<span id="last-change">Last change: <em>Update <a href="IfcCurveBoundedPlane.html">IfcCurveBoundedPlane</a>.md (#888)</em> by Thomas Krijnen on 2024-08-15T18:05:20+02:00</span>
+<span id="last-change">Last change: <em>Remove curly brace tags</em> by Thomas Krijnen on 2026-09-24T10:05:46+02:00</span>
 </small>
 </p>
 <p>

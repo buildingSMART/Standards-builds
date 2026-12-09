@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>8.6.3.3 IfcDocumentInformation - IFC 4.4.0.0 Documentation</title>
+<title>8.6.3.3 IfcDocumentInformation - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.6.3.3 <a href="IfcDocumentInformation.html">IfcDocumentInformation</a></h1>
+<h1>8.6.3.3 IfcDocumentInformation</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -520,9 +521,7 @@
 <p><em><a href="IfcDocumentInformation.html">IfcDocumentInformation</a></em> captures "metadata" of an external document. The actual content of the document is not defined in this specification; instead, it can be found following the <em>Location</em> attribute.</p>
 <!-- end of short definition -->
 <p>The same <em><a href="IfcDocumentInformation.html">IfcDocumentInformation</a></em> can be referenced from the exchange structure in total or in parts (e.g. by referring to particular chapters or paragraphs) using the <em><a href="IfcDocumentReference.html">IfcDocumentReference</a></em>. All <em><a href="IfcDocumentReference.html">IfcDocumentReference</a></em>'s that utilize the <em><a href="IfcDocumentInformation.html">IfcDocumentInformation</a></em> are accessible by the inverse relationship <em>HasDocumentReferences</em>.</p>
-<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x.</aside>
-<p>{ .change-ifc2x4}</p>
-<aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> Attribute <em>HasDocumentReferences</em> changed to be inverse, attribute <em>Location</em> added, and attribute <em>ElectronicFormat</em> modified.</aside>
+<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x.</aside><aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> Attribute <em>HasDocumentReferences</em> changed to be inverse, attribute <em>Location</em> added, and attribute <em>ElectronicFormat</em> modified.</aside>
 <h2><a class="anchor" id="8.6.3.3.2-Entity-inheritance"></a>
     8.6.3.3.2 Entity inheritance
 <a class="link" href="#8.6.3.3.2-Entity-inheritance"><i data-feather="link"></i></a></h2>
@@ -542,6 +541,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.6.3.3.3-Attributes"></a>
     8.6.3.3.3 Attributes
 <a class="link" href="#8.6.3.3.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -796,29 +802,29 @@
     8.6.3.3.4 Formal representation
 <a class="link" href="#8.6.3.3.4-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcDocumentInformation.html"><span class="tok-nc">IfcDocumentInformation</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcExternalInformation.html"><span class="tok-nc">IfcExternalInformation</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">Identification</span> <span class="tok-o">:</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
-<span class="tok-n">Name</span> <span class="tok-o">:</span> <a href="IfcLabel.html"><span class="tok-nc">IfcLabel</span></a><span class="tok-p">;</span>
-<span class="tok-n">Description</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
-<span class="tok-n">Location</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcURIReference.html"><span class="tok-nc">IfcURIReference</span></a><span class="tok-p">;</span>
-<span class="tok-n">Purpose</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
-<span class="tok-n">IntendedUse</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
-<span class="tok-n">Scope</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
-<span class="tok-n">Revision</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLabel.html"><span class="tok-nc">IfcLabel</span></a><span class="tok-p">;</span>
-<span class="tok-n">DocumentOwner</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">Editors</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">CreationTime</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDateTime.html"><span class="tok-nc">IfcDateTime</span></a><span class="tok-p">;</span>
-<span class="tok-n">LastRevisionTime</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDateTime.html"><span class="tok-nc">IfcDateTime</span></a><span class="tok-p">;</span>
-<span class="tok-n">ElectronicFormat</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
-<span class="tok-n">ValidFrom</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDate.html"><span class="tok-nc">IfcDate</span></a><span class="tok-p">;</span>
-<span class="tok-n">ValidUntil</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDate.html"><span class="tok-nc">IfcDate</span></a><span class="tok-p">;</span>
-<span class="tok-n">Confidentiality</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDocumentConfidentialityEnum.html"><span class="tok-nc">IfcDocumentConfidentialityEnum</span></a><span class="tok-p">;</span>
-<span class="tok-n">Status</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDocumentStatusEnum.html"><span class="tok-nc">IfcDocumentStatusEnum</span></a><span class="tok-p">;</span>
-<span class="tok-k">INVERSE</span>
-<span class="tok-n">DocumentInfoForObjects</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcRelAssociatesDocument.html"><span class="tok-nc">IfcRelAssociatesDocument</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatingDocument</span><span class="tok-p">;</span>
-<span class="tok-n">HasDocumentReferences</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcDocumentReference.html"><span class="tok-nc">IfcDocumentReference</span></a> <span class="tok-k">FOR</span> <span class="tok-n">ReferencedDocument</span><span class="tok-p">;</span>
-<span class="tok-n">IsPointedTo</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcDocumentInformationRelationship.html"><span class="tok-nc">IfcDocumentInformationRelationship</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatedDocuments</span><span class="tok-p">;</span>
-<span class="tok-n">IsPointer</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-m">1</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcDocumentInformationRelationship.html"><span class="tok-nc">IfcDocumentInformationRelationship</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatingDocument</span><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcExternalInformation.html"><span class="tok-nc">IfcExternalInformation</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">Identification</span> <span class="tok-o">:</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Name</span> <span class="tok-o">:</span> <a href="IfcLabel.html"><span class="tok-nc">IfcLabel</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Description</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Location</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcURIReference.html"><span class="tok-nc">IfcURIReference</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Purpose</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
+	<span class="tok-n">IntendedUse</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Scope</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcText.html"><span class="tok-nc">IfcText</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Revision</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLabel.html"><span class="tok-nc">IfcLabel</span></a><span class="tok-p">;</span>
+	<span class="tok-n">DocumentOwner</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Editors</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">CreationTime</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDateTime.html"><span class="tok-nc">IfcDateTime</span></a><span class="tok-p">;</span>
+	<span class="tok-n">LastRevisionTime</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDateTime.html"><span class="tok-nc">IfcDateTime</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ElectronicFormat</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ValidFrom</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDate.html"><span class="tok-nc">IfcDate</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ValidUntil</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDate.html"><span class="tok-nc">IfcDate</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Confidentiality</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDocumentConfidentialityEnum.html"><span class="tok-nc">IfcDocumentConfidentialityEnum</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Status</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDocumentStatusEnum.html"><span class="tok-nc">IfcDocumentStatusEnum</span></a><span class="tok-p">;</span>
+ <span class="tok-k">INVERSE</span>
+	<span class="tok-n">DocumentInfoForObjects</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcRelAssociatesDocument.html"><span class="tok-nc">IfcRelAssociatesDocument</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatingDocument</span><span class="tok-p">;</span>
+	<span class="tok-n">HasDocumentReferences</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcDocumentReference.html"><span class="tok-nc">IfcDocumentReference</span></a> <span class="tok-k">FOR</span> <span class="tok-n">ReferencedDocument</span><span class="tok-p">;</span>
+	<span class="tok-n">IsPointedTo</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcDocumentInformationRelationship.html"><span class="tok-nc">IfcDocumentInformationRelationship</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatedDocuments</span><span class="tok-p">;</span>
+	<span class="tok-n">IsPointer</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">0</span><span class="tok-o">:</span><span class="tok-m">1</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcDocumentInformationRelationship.html"><span class="tok-nc">IfcDocumentInformationRelationship</span></a> <span class="tok-k">FOR</span> <span class="tok-n">RelatingDocument</span><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.6.3.3.5-References"></a>
     8.6.3.3.5 References
@@ -837,25 +843,9 @@
 </p>
 <p>
 <small>
-<span id="contributors">4 contributor(s):
-<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="luz paz" class="contributor-icon" src="https://github.com/luzpaz.png?size=32" title="luz paz"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/> </span><br/>
-<span id="last-change">Last change: <em>Improve definition split (#876)
-
-* bring back headers
-
-headers were previously removed by mistake, now bringing them back
-
-* add new lines and rename the tag
-
-add the word 'short' in it
-
-* unify newlines
-
-make exactly one newline before and two after the tag
-
-* resolving typos
-
-Because bringing back headers required to go back in time to previous version, I'm now re-resolving the issues: #861, #860, #856</em> by ArturTomczak on 2024-07-16T16:07:28+02:00</span>
+<span id="contributors">5 contributor(s):
+<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="luz paz" class="contributor-icon" src="https://github.com/luzpaz.png?size=32" title="luz paz"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/> </span><br/>
+<span id="last-change">Last change: <em>Remove curly brace tags</em> by Thomas Krijnen on 2026-09-24T10:05:46+02:00</span>
 </small>
 </p>
 <p>

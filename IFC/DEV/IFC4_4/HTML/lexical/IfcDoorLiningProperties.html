@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>7.1.3.1 IfcDoorLiningProperties - IFC 4.4.0.0 Documentation</title>
+<title>7.1.3.1 IfcDoorLiningProperties - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -245,7 +246,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>7.1.3.1 <a href="IfcDoorLiningProperties.html">IfcDoorLiningProperties</a></h1>
+<h1>7.1.3.1 IfcDoorLiningProperties</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -535,9 +536,7 @@
 <li>TransomThickness</li>
 </ul>
 <p>The depth of the transom is identical to the depth of the lining and not given as separate parameter.</p>
-<aside class="aside-note"><mark>NOTE</mark> <em>LiningDepth</em> describes the length of the lining along the reveal of the door opening. It can be given by an absolute value if the door lining has a specific depth depending on the door style. However often it is equal to the wall thickness. If the same door style is used (like the same type of single swing door), but inserted into different walls with different thicknesses, it would be necessary to create a special door style for each wall thickness. Therefore several CAD systems allow to set the value to "automatically aligned" to wall thickness. This should be exchanged by leaving the optional attribute LiningDepth unassigned. The same agreement applies to <em>ThresholdDepth</em>.</aside><aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2.0. Has been renamed from <em>IfcDoorLining</em> in IFC2x.</aside>
-<p>{ .change-ifc2x4}</p>
-<aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> The following attributes have been added <em>LiningToPanelOffsetX</em>, <em>LiningToPanelOffsetY</em>. The attribute <em>ShapeAspectStyle</em> is deprecated and shall no longer be used. Supertype changed to new <em><a href="IfcPreDefinedPropertySet.html">IfcPreDefinedPropertySet</a></em>.</aside><aside class="aside-ifc4.3.2.0"><mark>IFC4.3.2.0-DEPRECATION</mark> This entity, and most other subtypes of <a href="IfcPreDefinedPropertySet.html">IfcPreDefinedPropertySet</a>, are now deprecated. Use <a href="Pset_DoorLiningProperties.html">Pset_DoorLiningProperties</a> instead.</aside>
+<aside class="aside-note"><mark>NOTE</mark> <em>LiningDepth</em> describes the length of the lining along the reveal of the door opening. It can be given by an absolute value if the door lining has a specific depth depending on the door style. However often it is equal to the wall thickness. If the same door style is used (like the same type of single swing door), but inserted into different walls with different thicknesses, it would be necessary to create a special door style for each wall thickness. Therefore several CAD systems allow to set the value to "automatically aligned" to wall thickness. This should be exchanged by leaving the optional attribute LiningDepth unassigned. The same agreement applies to <em>ThresholdDepth</em>.</aside><aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2.0. Has been renamed from <em>IfcDoorLining</em> in IFC2x.</aside><aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> The following attributes have been added <em>LiningToPanelOffsetX</em>, <em>LiningToPanelOffsetY</em>. The attribute <em>ShapeAspectStyle</em> is deprecated and shall no longer be used. Supertype changed to new <em><a href="IfcPreDefinedPropertySet.html">IfcPreDefinedPropertySet</a></em>.</aside><aside class="aside-ifc4.3.2.0"><mark>IFC4.3.2.0-DEPRECATION</mark> This entity, and most other subtypes of <a href="IfcPreDefinedPropertySet.html">IfcPreDefinedPropertySet</a>, are now deprecated. Use <a href="Pset_DoorLiningProperties.html">Pset_DoorLiningProperties</a> instead.</aside>
 <h2><a class="anchor" id="7.1.3.1.2-Entity-inheritance"></a>
     7.1.3.1.2 Entity inheritance
 <a class="link" href="#7.1.3.1.2-Entity-inheritance"><i data-feather="link"></i></a></h2>
@@ -583,6 +582,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="7.1.3.1.3-Attributes"></a>
     7.1.3.1.3 Attributes
 <a class="link" href="#7.1.3.1.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -939,9 +945,9 @@ If the <em>TransomThickness</em> is set to zero (and the <em>TransomOffset</em> 
 </tr>
 <tr>
 <td colspan="2">
-<pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span>
-<span class="tok-nb">AND</span>
-<span class="tok-p">(</span><span class="tok-s1">'IFC4X4_DEV_20260525.IFCDOORTYPE'</span> <span class="tok-nb">IN</span> <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span></code></pre>
+<pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span> 
+<span class="tok-nb">AND</span> 
+<span class="tok-p">(</span><span class="tok-s1">'IFC4X3_ADD2_DEV_20260526.IFCDOORTYPE'</span> <span class="tok-nb">IN</span> <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span></code></pre>
 </td>
 </tr>
 </tbody>
@@ -1004,30 +1010,30 @@ If the <em>TransomThickness</em> is set to zero (and the <em>TransomOffset</em> 
     7.1.3.1.6 Formal representation
 <a class="link" href="#7.1.3.1.6-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcDoorLiningProperties.html"><span class="tok-nc">IfcDoorLiningProperties</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcPreDefinedPropertySet.html"><span class="tok-nc">IfcPreDefinedPropertySet</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">LiningDepth</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">LiningThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcNonNegativeLengthMeasure.html"><span class="tok-nc">IfcNonNegativeLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">ThresholdDepth</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">ThresholdThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcNonNegativeLengthMeasure.html"><span class="tok-nc">IfcNonNegativeLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">TransomThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcNonNegativeLengthMeasure.html"><span class="tok-nc">IfcNonNegativeLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">TransomOffset</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">LiningOffset</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">ThresholdOffset</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">CasingThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">CasingDepth</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">ShapeAspectStyle</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcShapeAspect.html"><span class="tok-nc">IfcShapeAspect</span></a><span class="tok-p">;</span>
-<span class="tok-n">LiningToPanelOffsetX</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">LiningToPanelOffsetY</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-k">WHERE</span>
-<span class="tok-n">WR31</span> <span class="tok-o">:</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">LiningDepth</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">LiningThickness</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">WR32</span> <span class="tok-o">:</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">ThresholdDepth</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">ThresholdThickness</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">WR33</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">TransomOffset</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">TransomThickness</span><span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-n">XOR</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcPreDefinedPropertySet.html"><span class="tok-nc">IfcPreDefinedPropertySet</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">LiningDepth</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">LiningThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcNonNegativeLengthMeasure.html"><span class="tok-nc">IfcNonNegativeLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ThresholdDepth</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ThresholdThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcNonNegativeLengthMeasure.html"><span class="tok-nc">IfcNonNegativeLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">TransomThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcNonNegativeLengthMeasure.html"><span class="tok-nc">IfcNonNegativeLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">TransomOffset</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">LiningOffset</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ThresholdOffset</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">CasingThickness</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">CasingDepth</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPositiveLengthMeasure.html"><span class="tok-nc">IfcPositiveLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ShapeAspectStyle</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcShapeAspect.html"><span class="tok-nc">IfcShapeAspect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">LiningToPanelOffsetX</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">LiningToPanelOffsetY</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLengthMeasure.html"><span class="tok-nc">IfcLengthMeasure</span></a><span class="tok-p">;</span>
+ <span class="tok-k">WHERE</span>
+	<span class="tok-n">WR31</span> <span class="tok-o">:</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">LiningDepth</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">LiningThickness</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">WR32</span> <span class="tok-o">:</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">ThresholdDepth</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">ThresholdThickness</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">WR33</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">TransomOffset</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">TransomThickness</span><span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-n">XOR</span>
 <span class="tok-p">(</span><span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">TransomOffset</span><span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">TransomThickness</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">WR34</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">CasingDepth</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">CasingThickness</span><span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-n">XOR</span>
+	<span class="tok-n">WR34</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">CasingDepth</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">CasingThickness</span><span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-n">XOR</span>
 <span class="tok-p">(</span><span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">CasingDepth</span><span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">NOT</span><span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-n">CasingThickness</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">WR35</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span>
-<span class="tok-nb">AND</span>
-<span class="tok-p">(</span><span class="tok-s1">'IFC4X4_DEV_20260525.IFCDOORTYPE'</span> <span class="tok-nb">IN</span> <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">WR35</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-nb">EXISTS</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span> 
+<span class="tok-nb">AND</span> 
+<span class="tok-p">(</span><span class="tok-s1">'IFC4X3_ADD2_DEV_20260526.IFCDOORTYPE'</span> <span class="tok-nb">IN</span> <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcPropertySetDefinition.html"><span class="tok-nc">IfcPropertySetDefinition</span></a><span class="tok-p">.</span><span class="tok-n">DefinesType</span><span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-p">]</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="7.1.3.1.7-References"></a>
     7.1.3.1.7 References
@@ -1045,23 +1051,7 @@ If the <em>TransomThickness</em> is set to zero (and the <em>TransomOffset</em> 
 <small>
 <span id="contributors">5 contributor(s):
 <img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="luz paz" class="contributor-icon" src="https://github.com/luzpaz.png?size=32" title="luz paz"/> </span><br/>
-<span id="last-change">Last change: <em>Improve definition split (#876)
-
-* bring back headers
-
-headers were previously removed by mistake, now bringing them back
-
-* add new lines and rename the tag
-
-add the word 'short' in it
-
-* unify newlines
-
-make exactly one newline before and two after the tag
-
-* resolving typos
-
-Because bringing back headers required to go back in time to previous version, I'm now re-resolving the issues: #861, #860, #856</em> by ArturTomczak on 2024-07-16T16:07:28+02:00</span>
+<span id="last-change">Last change: <em>Remove curly brace tags</em> by Thomas Krijnen on 2026-09-24T10:05:46+02:00</span>
 </small>
 </p>
 <p>
@@ -1175,7 +1165,7 @@ to
 <li>
 <small>
 <i data-feather="edit"></i>                                deprecated,
-                                Is now deprecated
+                                Is now deprecated. This entity, and most other subtypes of <a href="IfcPreDefinedPropertySet.html">IfcPreDefinedPropertySet</a>, are now deprecated. Use <a href="Pset_DoorLiningProperties.html">Pset_DoorLiningProperties</a> instead.
                             </small>
 </li>
 <li>

@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>6.4.3.1 IfcAsset - IFC 4.4.0.0 Documentation</title>
+<title>6.4.3.1 IfcAsset - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -230,7 +231,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>6.4.3.1 <a href="IfcAsset.html">IfcAsset</a></h1>
+<h1>6.4.3.1 IfcAsset</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -474,9 +475,7 @@
 <p>An asset is generally the level of granularity at which maintenance operations are undertaken. An asset is a group that can contain one or more elements. Whilst the financial value of a component or element can be defined, financial value is also defined for accounting purposes at the level of the asset.</p>
 <p>There are a number of actors that can be associated with an asset, each actor having a role. Actors within the scope of the project are indicated using the <a href="IfcRelAssignsToActor.html">IfcRelAssignsToActor</a> relationship in which case roles should be defined through the <a href="IfcActorRole.html">IfcActorRole</a> class; otherwise principal actors are identified as attributes of the class. In the existence of both, direct attributes take precedence.</p>
 <p>There are a number of costs that can be associated with an asset, each cost having a role. These are specified through the <em>OriginalValue</em>, <em>CurrentValue</em>, <em>TotalReplacementCost</em> and <em>DepreciatedValue</em> attributes.</p>
-<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x.</aside>
-<p>{ .change-ifc2x4}</p>
-<aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> All attributes made optional and date values changed to use <em><a href="IfcDate.html">IfcDate</a></em>.</aside>
+<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x.</aside><aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> All attributes made optional and date values changed to use <em><a href="IfcDate.html">IfcDate</a></em>.</aside>
 <h2><a class="anchor" id="6.4.3.1.2-Entity-inheritance"></a>
     6.4.3.1.2 Entity inheritance
 <a class="link" href="#6.4.3.1.2-Entity-inheritance"><i data-feather="link"></i></a></h2>
@@ -525,6 +524,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="6.4.3.1.3-Attributes"></a>
     6.4.3.1.3 Attributes
 <a class="link" href="#6.4.3.1.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -1298,28 +1304,28 @@
 <p class="search-skip">This concept can be applied to the following resources:</p>
 <ul>
 <li>
-                        <a href="Pset_InstallationOccurrence.html">Pset_InstallationOccurrence</a>
-                    </li>
-<li>
-                        <a href="Pset_MaintenanceTriggerPerformance.html">Pset_MaintenanceTriggerPerformance</a>
-                    </li>
-<li>
-                        <a href="Pset_MaintenanceTriggerCondition.html">Pset_MaintenanceTriggerCondition</a>
-                    </li>
-<li>
-                        <a href="Pset_MaintenanceStrategy.html">Pset_MaintenanceStrategy</a>
-                    </li>
-<li>
                         <a href="Pset_Asset.html">Pset_Asset</a>
-                    </li>
-<li>
-                        <a href="Pset_RepairOccurrence.html">Pset_RepairOccurrence</a>
                     </li>
 <li>
                         <a href="Pset_Condition.html">Pset_Condition</a>
                     </li>
 <li>
+                        <a href="Pset_InstallationOccurrence.html">Pset_InstallationOccurrence</a>
+                    </li>
+<li>
+                        <a href="Pset_MaintenanceStrategy.html">Pset_MaintenanceStrategy</a>
+                    </li>
+<li>
+                        <a href="Pset_MaintenanceTriggerCondition.html">Pset_MaintenanceTriggerCondition</a>
+                    </li>
+<li>
                         <a href="Pset_MaintenanceTriggerDuration.html">Pset_MaintenanceTriggerDuration</a>
+                    </li>
+<li>
+                        <a href="Pset_MaintenanceTriggerPerformance.html">Pset_MaintenanceTriggerPerformance</a>
+                    </li>
+<li>
+                        <a href="Pset_RepairOccurrence.html">Pset_RepairOccurrence</a>
                     </li>
 </ul>
 </td>
@@ -1330,16 +1336,16 @@
     6.4.3.1.6 Formal representation
 <a class="link" href="#6.4.3.1.6-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcAsset.html"><span class="tok-nc">IfcAsset</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcGroup.html"><span class="tok-nc">IfcGroup</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">Identification</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
-<span class="tok-n">OriginalValue</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
-<span class="tok-n">CurrentValue</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
-<span class="tok-n">TotalReplacementCost</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
-<span class="tok-n">Owner</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">User</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">ResponsiblePerson</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPerson.html"><span class="tok-nc">IfcPerson</span></a><span class="tok-p">;</span>
-<span class="tok-n">IncorporationDate</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDate.html"><span class="tok-nc">IfcDate</span></a><span class="tok-p">;</span>
-<span class="tok-n">DepreciatedValue</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcGroup.html"><span class="tok-nc">IfcGroup</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">Identification</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
+	<span class="tok-n">OriginalValue</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
+	<span class="tok-n">CurrentValue</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
+	<span class="tok-n">TotalReplacementCost</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Owner</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">User</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcActorSelect.html"><span class="tok-nc">IfcActorSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ResponsiblePerson</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcPerson.html"><span class="tok-nc">IfcPerson</span></a><span class="tok-p">;</span>
+	<span class="tok-n">IncorporationDate</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDate.html"><span class="tok-nc">IfcDate</span></a><span class="tok-p">;</span>
+	<span class="tok-n">DepreciatedValue</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcCostValue.html"><span class="tok-nc">IfcCostValue</span></a><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="6.4.3.1.7-References"></a>
     6.4.3.1.7 References
@@ -1356,24 +1362,8 @@
 <p>
 <small>
 <span id="contributors">4 contributor(s):
-<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="aothms" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QU88L3RleHQ+Cjwvc3ZnPg==" title="aothms"/> </span><br/>
-<span id="last-change">Last change: <em>Improve definition split (#876)
-
-* bring back headers
-
-headers were previously removed by mistake, now bringing them back
-
-* add new lines and rename the tag
-
-add the word 'short' in it
-
-* unify newlines
-
-make exactly one newline before and two after the tag
-
-* resolving typos
-
-Because bringing back headers required to go back in time to previous version, I'm now re-resolving the issues: #861, #860, #856</em> by ArturTomczak on 2024-07-16T16:07:28+02:00</span>
+<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/> </span><br/>
+<span id="last-change">Last change: <em>Remove curly brace tags</em> by Thomas Krijnen on 2026-09-24T10:05:46+02:00</span>
 </small>
 </p>
 <p>

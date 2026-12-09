@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>8.12.3.32 IfcSurfaceStyleRendering - IFC 4.4.0.0 Documentation</title>
+<title>8.12.3.32 IfcSurfaceStyleRendering - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.12.3.32 <a href="IfcSurfaceStyleRendering.html">IfcSurfaceStyleRendering</a></h1>
+<h1>8.12.3.32 IfcSurfaceStyleRendering</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -512,8 +513,8 @@
 </div>
 </div>
 </aside>
-<div class="mvd search-skip" title="Included in Product Geometry Colour, Surface Tessellation Geometry">RV ⓘ</div>
-<div class="mvd search-skip" title="Included in Product Geometry Colour, Surface Tessellation Geometry">AbV ⓘ</div>
+<div class="mvd search-skip" title="Included in Product Geometry Colour, Surface Tessellation Geometry, Type Body Tessellated Geometry">RV ⓘ</div>
+<div class="mvd search-skip" title="Included in Product Geometry Colour, Surface Tessellation Geometry, Type Body Tessellated Geometry">AbV ⓘ</div>
 <h2><a class="anchor" id="8.12.3.32.1-Semantic-definition"></a>
     8.12.3.32.1 Semantic definition
 <a class="link" href="#8.12.3.32.1-Semantic-definition"><i data-feather="link"></i></a></h2>
@@ -565,6 +566,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.12.3.32.3-Attributes"></a>
     8.12.3.32.3 Attributes
 <a class="link" href="#8.12.3.32.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -719,14 +727,14 @@ The reflection factor specifies the amount of contribution made by light from th
     8.12.3.32.4 Formal representation
 <a class="link" href="#8.12.3.32.4-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcSurfaceStyleRendering.html"><span class="tok-nc">IfcSurfaceStyleRendering</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcSurfaceStyleShading.html"><span class="tok-nc">IfcSurfaceStyleShading</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">DiffuseColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
-<span class="tok-n">TransmissionColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
-<span class="tok-n">DiffuseTransmissionColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
-<span class="tok-n">ReflectionColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
-<span class="tok-n">SpecularColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
-<span class="tok-n">SpecularHighlight</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcSpecularHighlightSelect.html"><span class="tok-nc">IfcSpecularHighlightSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">ReflectanceMethod</span> <span class="tok-o">:</span> <a href="IfcReflectanceMethodEnum.html"><span class="tok-nc">IfcReflectanceMethodEnum</span></a><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcSurfaceStyleShading.html"><span class="tok-nc">IfcSurfaceStyleShading</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">DiffuseColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
+	<span class="tok-n">TransmissionColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
+	<span class="tok-n">DiffuseTransmissionColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ReflectionColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
+	<span class="tok-n">SpecularColour</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcColourOrFactor.html"><span class="tok-nc">IfcColourOrFactor</span></a><span class="tok-p">;</span>
+	<span class="tok-n">SpecularHighlight</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcSpecularHighlightSelect.html"><span class="tok-nc">IfcSpecularHighlightSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ReflectanceMethod</span> <span class="tok-o">:</span> <a href="IfcReflectanceMethodEnum.html"><span class="tok-nc">IfcReflectanceMethodEnum</span></a><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.12.3.32.5-References"></a>
     8.12.3.32.5 References
@@ -786,6 +794,29 @@ Because bringing back headers required to go back in time to previous version, I
 <small>
 <i data-feather="x-square"></i>                                attribute,
                                 Transparency
+                            </small>
+</li>
+</ul>
+<h4><a class="anchor" id="8.12.3.32.6.2-IFC4.3-ADD2"></a>
+                        8.12.3.32.6.2 IFC4.3_ADD2
+                    <a class="link" href="#8.12.3.32.6.2-IFC4.3-ADD2"><i data-feather="link"></i></a></h4>
+<ul class="changelog">
+<li>
+<small>
+<i data-feather="edit"></i>                                attribute DiffuseTransmissionColour,
+                                Is now deprecated
+                            </small>
+</li>
+<li>
+<small>
+<i data-feather="edit"></i>                                attribute ReflectionColour,
+                                Is now deprecated
+                            </small>
+</li>
+<li>
+<small>
+<i data-feather="edit"></i>                                attribute TransmissionColour,
+                                Is now deprecated
                             </small>
 </li>
 </ul>

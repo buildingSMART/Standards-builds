@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>5.4.3.54 IfcRelInterferesElements - IFC 4.4.0.0 Documentation</title>
+<title>5.4.3.54 IfcRelInterferesElements - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -224,7 +225,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>5.4.3.54 <a href="IfcRelInterferesElements.html">IfcRelInterferesElements</a></h1>
+<h1>5.4.3.54 IfcRelInterferesElements</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -544,6 +545,13 @@ The relation orientation may be required by certain <em>InterferenceType</em> va
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="5.4.3.54.3-Attributes"></a>
     5.4.3.54.3 Attributes
 <a class="link" href="#5.4.3.54.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -773,15 +781,15 @@ The relation orientation may be required by certain <em>InterferenceType</em> va
     5.4.3.54.6 Formal representation
 <a class="link" href="#5.4.3.54.6-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcRelInterferesElements.html"><span class="tok-nc">IfcRelInterferesElements</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcRelConnects.html"><span class="tok-nc">IfcRelConnects</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">RelatingElement</span> <span class="tok-o">:</span> <a href="IfcInterferenceSelect.html"><span class="tok-nc">IfcInterferenceSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">RelatedElement</span> <span class="tok-o">:</span> <a href="IfcInterferenceSelect.html"><span class="tok-nc">IfcInterferenceSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">InterferenceGeometry</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcConnectionGeometry.html"><span class="tok-nc">IfcConnectionGeometry</span></a><span class="tok-p">;</span>
-<span class="tok-n">InterferenceType</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
-<span class="tok-n">ImpliedOrder</span> <span class="tok-o">:</span> <a href="IfcLogical.html"><span class="tok-nc">IfcLogical</span></a><span class="tok-p">;</span>
-<span class="tok-n">InterferenceSpace</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcSpatialZone.html"><span class="tok-nc">IfcSpatialZone</span></a><span class="tok-p">;</span>
-<span class="tok-k">WHERE</span>
-<span class="tok-n">NoSelfReference</span> <span class="tok-o">:</span> <span class="tok-n">RelatingElement</span> <span class="tok-o">:&lt;&gt;:</span> <span class="tok-n">RelatedElement</span><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcRelConnects.html"><span class="tok-nc">IfcRelConnects</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">RelatingElement</span> <span class="tok-o">:</span> <a href="IfcInterferenceSelect.html"><span class="tok-nc">IfcInterferenceSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">RelatedElement</span> <span class="tok-o">:</span> <a href="IfcInterferenceSelect.html"><span class="tok-nc">IfcInterferenceSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">InterferenceGeometry</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcConnectionGeometry.html"><span class="tok-nc">IfcConnectionGeometry</span></a><span class="tok-p">;</span>
+	<span class="tok-n">InterferenceType</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcIdentifier.html"><span class="tok-nc">IfcIdentifier</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ImpliedOrder</span> <span class="tok-o">:</span> <a href="IfcLogical.html"><span class="tok-nc">IfcLogical</span></a><span class="tok-p">;</span>
+	<span class="tok-n">InterferenceSpace</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcSpatialZone.html"><span class="tok-nc">IfcSpatialZone</span></a><span class="tok-p">;</span>
+ <span class="tok-k">WHERE</span>
+	<span class="tok-n">NoSelfReference</span> <span class="tok-o">:</span> <span class="tok-n">RelatingElement</span> <span class="tok-o">:&lt;&gt;:</span> <span class="tok-n">RelatedElement</span><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="5.4.3.54.7-References"></a>
     5.4.3.54.7 References

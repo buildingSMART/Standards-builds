@@ -4,7 +4,7 @@
 <link href="../assets/css/style.css" rel="stylesheet"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta charset="utf-8"/>
-<title>8.12.3.14 IfcFillAreaStyle - IFC 4.4.0.0 Documentation</title>
+<title>8.12.3.14 IfcFillAreaStyle - IFC 4.3.2.0 Documentation</title>
 <link href="../assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href=".." id="site-root"/>
 <script>window.is_iso = false;</script>
@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
-<p class="header-title">IFC 4.4.0.0 build 20261001 (IFC4X4_DEV_20260525)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_3_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.3.2.0 build 20261209 (IFC4X3_ADD2_DEV_20260526)
                             <small style="background-color: #b3cde3;">⚠ buildingSMART Working Draft. All content is under development.</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.12.3.14 <a href="IfcFillAreaStyle.html">IfcFillAreaStyle</a></h1>
+<h1>8.12.3.14 IfcFillAreaStyle</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -517,7 +518,7 @@
 <h2><a class="anchor" id="8.12.3.14.1-Semantic-definition"></a>
     8.12.3.14.1 Semantic definition
 <a class="link" href="#8.12.3.14.1-Semantic-definition"><i data-feather="link"></i></a></h2>
-<p>An <em><a href="IfcFillAreaStyle.html">IfcFillAreaStyle</a></em> provides the style table for presentation information assigned to annotation fill areas or surfaces for hatching and tiling. The <em>IfcFillAreaStyle_defines hatches as model hatches, that is, the distance between hatch lines, or the curve patterns of hatch lines are given in model space dimensions (that have to be scaled using the target plot scale). The _IfcFillAreaStyle</em> allows for the following combinations of defining the style of hatching and tiling:</p>
+<p>An <em><a href="IfcFillAreaStyle.html">IfcFillAreaStyle</a></em> provides the style table for presentation information assigned to annotation fill areas or surfaces for hatching and tiling. The _IfcFillAreaStyle_defines hatches as model hatches, that is, the distance between hatch lines, or the curve patterns of hatch lines are given in model space dimensions (that have to be scaled using the target plot scale). The <em><a href="IfcFillAreaStyle.html">IfcFillAreaStyle</a></em> allows for the following combinations of defining the style of hatching and tiling:</p>
 <ul>
 <li>Solid fill for areas and surfaces by only assigning <em><a href="IfcColour.html">IfcColour</a></em> to the set of <em>FillStyles</em>. It then provides the background colour for the filled area or surface.</li>
 </ul>
@@ -541,12 +542,8 @@
 <p>Measures given to a hatch or tile pattern are given in global drawing length units.</p>
 <aside class="aside-note"><mark>NOTE</mark> Global units are defined at the single <em><a href="IfcProject.html">IfcProject</a></em> instance, given by <em>UnitsInContext:<a href="IfcUnitAssignment.html">IfcUnitAssignment</a></em>, the same units are used for the geometric representation items and for the style definitions.</aside>
 <p>The measure values for hatch or tile pattern apply to the model space with a target plot scale provided for the correct appearance in the default plot scale.</p>
-<aside class="aside-note"><mark>NOTE</mark> the target plot scale is given by <em><a href="IfcGeometricRepresentationSubContext.html">IfcGeometricRepresentationSubContext</a>.TargetScale</em>.</aside>
-<p>{ .extDef}</p>
-<aside class="aside-note"><mark>NOTE</mark> Definition according to ISO/CD 10303-46:1992
-The style for filling visible curve segments, annotation fill areas or surfaces with tiles or hatches.</aside><aside class="aside-note"><mark>NOTE</mark> Corresponding ISO 10303 name: fill_area_style. Please refer to ISO/IS 10303-46:1994 for the final definition of the formal standard.</aside><aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x2.</aside>
-<p>{ .deprecated}</p>
-<blockquote>
+<aside class="aside-note"><mark>NOTE</mark> the target plot scale is given by <em><a href="IfcGeometricRepresentationSubContext.html">IfcGeometricRepresentationSubContext</a>.TargetScale</em>.</aside><aside class="aside-note"><mark>NOTE</mark> Definition according to ISO/CD 10303-46:1992
+The style for filling visible curve segments, annotation fill areas or surfaces with tiles or hatches.</aside><aside class="aside-note"><mark>NOTE</mark> Corresponding ISO 10303 name: fill_area_style. Please refer to ISO/IS 10303-46:1994 for the final definition of the formal standard.</aside><aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x2.</aside><blockquote>
 <p>DEPRECATION The use of <a href="IfcFillAreaStyleTiles.html">IfcFillAreaStyleTiles</a> is deprecated, as its definition might change is future releases.</p>
 </blockquote>
 <h2><a class="anchor" id="8.12.3.14.2-Entity-inheritance"></a>
@@ -569,6 +566,13 @@ The style for filling visible curve segments, annotation fill areas or surfaces 
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.12.3.14.3-Attributes"></a>
     8.12.3.14.3 Attributes
 <a class="link" href="#8.12.3.14.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -677,9 +681,9 @@ The style for filling visible curve segments, annotation fill areas or surfaces 
 <tr>
 <td colspan="2">
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">QUERY</span><span class="tok-p">(</span><span class="tok-n">Style</span> <span class="tok-o">&lt;*</span> <span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span> <span class="tok-p">|</span>
-<span class="tok-s1">'IFC4X4_DEV_20260525.IFCCOLOUR'</span> <span class="tok-nb">IN</span>
-<span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
-<span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span></code></pre>
+  <span class="tok-s1">'IFC4X3_ADD2_DEV_20260526.IFCCOLOUR'</span> <span class="tok-nb">IN</span>
+   <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
+  <span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span></code></pre>
 </td>
 </tr>
 <tr>
@@ -691,9 +695,9 @@ The style for filling visible curve segments, annotation fill areas or surfaces 
 <tr>
 <td colspan="2">
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">QUERY</span><span class="tok-p">(</span><span class="tok-n">Style</span> <span class="tok-o">&lt;*</span> <span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span> <span class="tok-p">|</span>
-<span class="tok-s1">'IFC4X4_DEV_20260525.IFCEXTERNALLYDEFINEDHATCHSTYLE'</span> <span class="tok-nb">IN</span>
-<span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
-<span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span></code></pre>
+  <span class="tok-s1">'IFC4X3_ADD2_DEV_20260526.IFCEXTERNALLYDEFINEDHATCHSTYLE'</span> <span class="tok-nb">IN</span>
+   <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
+  <span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span></code></pre>
 </td>
 </tr>
 </tbody>
@@ -702,19 +706,19 @@ The style for filling visible curve segments, annotation fill areas or surfaces 
     8.12.3.14.5 Formal representation
 <a class="link" href="#8.12.3.14.5-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcFillAreaStyle.html"><span class="tok-nc">IfcFillAreaStyle</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcPresentationStyle.html"><span class="tok-nc">IfcPresentationStyle</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">FillStyles</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcFillStyleSelect.html"><span class="tok-nc">IfcFillStyleSelect</span></a><span class="tok-p">;</span>
-<span class="tok-n">ModelOrDraughting</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcBoolean.html"><span class="tok-nc">IfcBoolean</span></a><span class="tok-p">;</span>
-<span class="tok-k">WHERE</span>
-<span class="tok-n">ConsistentHatchStyleDef</span> <span class="tok-o">:</span> <a href="IfcCorrectFillAreaStyle.html"><span class="tok-nc">IfcCorrectFillAreaStyle</span></a><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">MaxOneColour</span> <span class="tok-o">:</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">QUERY</span><span class="tok-p">(</span><span class="tok-n">Style</span> <span class="tok-o">&lt;*</span> <span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span> <span class="tok-p">|</span>
-<span class="tok-s1">'IFC4X4_DEV_20260525.IFCCOLOUR'</span> <span class="tok-nb">IN</span>
-<span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
-<span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span><span class="tok-p">;</span>
-<span class="tok-n">MaxOneExtHatchStyle</span> <span class="tok-o">:</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">QUERY</span><span class="tok-p">(</span><span class="tok-n">Style</span> <span class="tok-o">&lt;*</span> <span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span> <span class="tok-p">|</span>
-<span class="tok-s1">'IFC4X4_DEV_20260525.IFCEXTERNALLYDEFINEDHATCHSTYLE'</span> <span class="tok-nb">IN</span>
-<span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
-<span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcPresentationStyle.html"><span class="tok-nc">IfcPresentationStyle</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">FillStyles</span> <span class="tok-o">:</span> <span class="tok-nb">SET</span> <span class="tok-p">[</span><span class="tok-m">1</span><span class="tok-o">:</span><span class="tok-err">?</span><span class="tok-p">]</span> <span class="tok-k">OF</span> <a href="IfcFillStyleSelect.html"><span class="tok-nc">IfcFillStyleSelect</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ModelOrDraughting</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcBoolean.html"><span class="tok-nc">IfcBoolean</span></a><span class="tok-p">;</span>
+ <span class="tok-k">WHERE</span>
+	<span class="tok-n">ConsistentHatchStyleDef</span> <span class="tok-o">:</span> <a href="IfcCorrectFillAreaStyle.html"><span class="tok-nc">IfcCorrectFillAreaStyle</span></a><span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">MaxOneColour</span> <span class="tok-o">:</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">QUERY</span><span class="tok-p">(</span><span class="tok-n">Style</span> <span class="tok-o">&lt;*</span> <span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span> <span class="tok-p">|</span>
+  <span class="tok-s1">'IFC4X3_ADD2_DEV_20260526.IFCCOLOUR'</span> <span class="tok-nb">IN</span>
+   <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
+  <span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span><span class="tok-p">;</span>
+	<span class="tok-n">MaxOneExtHatchStyle</span> <span class="tok-o">:</span> <span class="tok-nb">SIZEOF</span><span class="tok-p">(</span><span class="tok-nb">QUERY</span><span class="tok-p">(</span><span class="tok-n">Style</span> <span class="tok-o">&lt;*</span> <span class="tok-nb">SELF</span><span class="tok-p">.</span><span class="tok-n">FillStyles</span> <span class="tok-p">|</span>
+  <span class="tok-s1">'IFC4X3_ADD2_DEV_20260526.IFCEXTERNALLYDEFINEDHATCHSTYLE'</span> <span class="tok-nb">IN</span>
+   <span class="tok-nb">TYPEOF</span><span class="tok-p">(</span><span class="tok-n">Style</span><span class="tok-p">)</span>
+  <span class="tok-p">)</span><span class="tok-p">)</span> <span class="tok-o">&lt;=</span> <span class="tok-m">1</span><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.12.3.14.6-References"></a>
     8.12.3.14.6 References
@@ -731,24 +735,8 @@ The style for filling visible curve segments, annotation fill areas or surfaces 
 <p>
 <small>
 <span id="contributors">4 contributor(s):
-<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/> </span><br/>
-<span id="last-change">Last change: <em>Improve definition split (#876)
-
-* bring back headers
-
-headers were previously removed by mistake, now bringing them back
-
-* add new lines and rename the tag
-
-add the word 'short' in it
-
-* unify newlines
-
-make exactly one newline before and two after the tag
-
-* resolving typos
-
-Because bringing back headers required to go back in time to previous version, I'm now re-resolving the issues: #861, #860, #856</em> by ArturTomczak on 2024-07-16T16:07:28+02:00</span>
+<img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/> </span><br/>
+<span id="last-change">Last change: <em>Remove curly brace tags</em> by Thomas Krijnen on 2026-09-24T10:05:46+02:00</span>
 </small>
 </p>
 <p>
