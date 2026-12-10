@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<img src="../assets/img/IFC4x4-logo1.1-wide.png"/>
-<p class="header-title">IFC 4.4.0.0 build 20261126 (IFC4X4_PREVIEW_20261126)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.4.0.0 build 20261210 (IFC4X4_PREVIEW_20261210)
                             <small style="background-color: #fbb4ae;">⚠ Preview version - backwards incompatible changes are likely</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -230,7 +231,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>6.3.3.4 <a href="IfcDiscreteAccessoryType.html">IfcDiscreteAccessoryType</a></h1>
+<h1>6.3.3.4 IfcDiscreteAccessoryType</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -481,8 +482,7 @@
 <!-- end of short definition -->
 <p>It is used to define a discrete accessory type specification indicating the specific product information that is common to all occurrences of that product type. The <strong><a href="IfcDiscreteAccessoryType.html">IfcDiscreteAccessoryType</a></strong> may be declared within <em><a href="IfcProject.html">IfcProject</a></em> or <em><a href="IfcProjectLibrary.html">IfcProjectLibrary</a></em> using <em><a href="IfcRelDeclares.html">IfcRelDeclares</a></em> and may be exchanged with or without occurrences of the type. Occurrences of <strong><a href="IfcDiscreteAccessoryType.html">IfcDiscreteAccessoryType</a></strong> are represented by instances of <em><a href="IfcDiscreteAccessory.html">IfcDiscreteAccessory</a></em>.</p>
 <aside class="aside-history"><mark>HISTORY</mark> New entity in IFC4.</aside>
-<p>{ .use-head}
-Type Use Definition</p>
+<p>Type Use Definition</p>
 <p>The exact type information of the <em><a href="IfcDiscreteAccessoryType.html">IfcDiscreteAccessoryType</a></em> is given in the <em>PredefinedType</em> attribute, possibly in combination with the <em>ElementType</em> attribute inherited from <em><a href="IfcElementType.html">IfcElementType</a></em>. Standard <em>ElementType</em> designations are provided for guideline below. The list is not exhaustive and the list of definitions may be extended based on local agreements.</p>
 <p>Corbels as separate components:</p>
 <ul>
@@ -619,6 +619,13 @@ Type Use Definition</p>
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="6.3.3.4.3-Attributes"></a>
     6.3.3.4.3 Attributes
 <a class="link" href="#6.3.3.4.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -913,7 +920,7 @@ Type Use Definition</p>
 <tr>
 <td colspan="2">
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-p">(</span><span class="tok-n">PredefinedType</span> <span class="tok-o">&lt;&gt;</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">.</span><span class="tok-n">USERDEFINED</span><span class="tok-p">)</span> <span class="tok-nb">OR</span>
-<span class="tok-p">(</span><span class="tok-p">(</span><span class="tok-n">PredefinedType</span> <span class="tok-o">=</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">.</span><span class="tok-n">USERDEFINED</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span> <span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcElementType.html"><span class="tok-nc">IfcElementType</span></a><span class="tok-p">.</span><span class="tok-n">ElementType</span><span class="tok-p">)</span><span class="tok-p">)</span></code></pre>
+ <span class="tok-p">(</span><span class="tok-p">(</span><span class="tok-n">PredefinedType</span> <span class="tok-o">=</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">.</span><span class="tok-n">USERDEFINED</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span> <span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcElementType.html"><span class="tok-nc">IfcElementType</span></a><span class="tok-p">.</span><span class="tok-n">ElementType</span><span class="tok-p">)</span><span class="tok-p">)</span></code></pre>
 </td>
 </tr>
 </tbody>
@@ -1603,10 +1610,10 @@ Type Use Definition</p>
 <p class="search-skip">This concept can be applied to the following resources:</p>
 <ul>
 <li>
-                        <a href="Pset_Tolerance.html">Pset_Tolerance</a>
+                        <a href="Pset_Risk.html">Pset_Risk</a>
                     </li>
 <li>
-                        <a href="Pset_Risk.html">Pset_Risk</a>
+                        <a href="Pset_Tolerance.html">Pset_Tolerance</a>
                     </li>
 <li>
                         <a href="Pset_Uncertainty.html">Pset_Uncertainty</a>
@@ -1719,52 +1726,46 @@ Type Use Definition</p>
                 General
             </td>
 <td data-label="Description">
-<aside class="inherited search-skip">
-<small>
-<i data-feather="paperclip"></i>
-                        This is a further elaboration on an inherited concept.
-                    </small>
-</aside>
 <p class="search-skip">This concept can be applied to the following resources:</p>
 <ul>
 <li>
-                        <a href="Pset_EnvironmentalImpactValues.html">Pset_EnvironmentalImpactValues</a>
-                    </li>
-<li>
-                        <a href="Pset_ElementKinematics.html">Pset_ElementKinematics</a>
-                    </li>
-<li>
-                        <a href="Pset_Warranty.html">Pset_Warranty</a>
-                    </li>
-<li>
                         <a href="Pset_Condition.html">Pset_Condition</a>
-                    </li>
-<li>
-                        <a href="Pset_MaintenanceTriggerDuration.html">Pset_MaintenanceTriggerDuration</a>
-                    </li>
-<li>
-                        <a href="Pset_ManufacturerTypeInformation.html">Pset_ManufacturerTypeInformation</a>
-                    </li>
-<li>
-                        <a href="Pset_MaintenanceStrategy.html">Pset_MaintenanceStrategy</a>
                     </li>
 <li>
                         <a href="Pset_ConstructionAdministration.html">Pset_ConstructionAdministration</a>
                     </li>
 <li>
-                        <a href="Pset_MaintenanceTriggerCondition.html">Pset_MaintenanceTriggerCondition</a>
+                        <a href="Pset_ElementKinematics.html">Pset_ElementKinematics</a>
                     </li>
 <li>
-                        <a href="Pset_ServiceLife.html">Pset_ServiceLife</a>
-                    </li>
-<li>
-                        <a href="Pset_MaintenanceTriggerPerformance.html">Pset_MaintenanceTriggerPerformance</a>
+                        <a href="Pset_EnvironmentalCondition.html">Pset_EnvironmentalCondition</a>
                     </li>
 <li>
                         <a href="Pset_EnvironmentalImpactIndicators.html">Pset_EnvironmentalImpactIndicators</a>
                     </li>
 <li>
-                        <a href="Pset_EnvironmentalCondition.html">Pset_EnvironmentalCondition</a>
+                        <a href="Pset_EnvironmentalImpactValues.html">Pset_EnvironmentalImpactValues</a>
+                    </li>
+<li>
+                        <a href="Pset_MaintenanceStrategy.html">Pset_MaintenanceStrategy</a>
+                    </li>
+<li>
+                        <a href="Pset_MaintenanceTriggerCondition.html">Pset_MaintenanceTriggerCondition</a>
+                    </li>
+<li>
+                        <a href="Pset_MaintenanceTriggerDuration.html">Pset_MaintenanceTriggerDuration</a>
+                    </li>
+<li>
+                        <a href="Pset_MaintenanceTriggerPerformance.html">Pset_MaintenanceTriggerPerformance</a>
+                    </li>
+<li>
+                        <a href="Pset_ManufacturerTypeInformation.html">Pset_ManufacturerTypeInformation</a>
+                    </li>
+<li>
+                        <a href="Pset_ServiceLife.html">Pset_ServiceLife</a>
+                    </li>
+<li>
+                        <a href="Pset_Warranty.html">Pset_Warranty</a>
                     </li>
 </ul>
 </td>
@@ -1839,27 +1840,22 @@ Type Use Definition</p>
 <p class="search-skip">This concept can be applied to the following resources:</p>
 <ul>
 <li>
-                        <a href="Pset_DiscreteAccessoryStandardFixingPlate.html">Pset_DiscreteAccessoryStandardFixingPlate</a>
+                        <a href="Pset_BalanceWeightTensionerDesignCriteria.html">Pset_BalanceWeightTensionerDesignCriteria</a>
+                        (only applies to <code>TENSIONINGEQUIPMENT)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryColumnShoe.html">Pset_DiscreteAccessoryColumnShoe</a>
+                        (only applies to <code>SHOE)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryCornerFixingPlate.html">Pset_DiscreteAccessoryCornerFixingPlate</a>
                     </li>
 <li>
-                        <a href="Pset_DiscreteAccessoryWireLoop.html">Pset_DiscreteAccessoryWireLoop</a>
+                        <a href="Pset_DiscreteAccessoryDiagonalTrussConnector.html">Pset_DiscreteAccessoryDiagonalTrussConnector</a>
                     </li>
 <li>
-                        <a href="Pset_DiscreteAccessoryTypeInsulator.html">Pset_DiscreteAccessoryTypeInsulator</a>
-                        (only applies to <code>INSULATOR)
-                    </code></li>
-<li>
-                        <a href="Pset_SectionInsulator.html">Pset_SectionInsulator</a>
-                        (only applies to <code>INSULATOR)
-                    </code></li>
-<li>
-                        <a href="Pset_DiscreteAccessoryTypeWaterBarrier.html">Pset_DiscreteAccessoryTypeWaterBarrier</a>
-                        (only applies to <code>WATER_BARRIER)
-                    </code></li>
-<li>
-                        <a href="Pset_DiscreteAccessoryTypeRailLubrication.html">Pset_DiscreteAccessoryTypeRailLubrication</a>
-                        (only applies to <code>RAIL_LUBRICATION)
-                    </code></li>
+                        <a href="Pset_DiscreteAccessoryEdgeFixingPlate.html">Pset_DiscreteAccessoryEdgeFixingPlate</a>
+                    </li>
 <li>
                         <a href="Pset_DiscreteAccessoryFixingSocket.html">Pset_DiscreteAccessoryFixingSocket</a>
                     </li>
@@ -1867,62 +1863,67 @@ Type Use Definition</p>
                         <a href="Pset_DiscreteAccessoryLadderTrussConnector.html">Pset_DiscreteAccessoryLadderTrussConnector</a>
                     </li>
 <li>
-                        <a href="Pset_DiscreteAccessoryColumnShoe.html">Pset_DiscreteAccessoryColumnShoe</a>
-                        (only applies to <code>SHOE)
-                    </code></li>
-<li>
-                        <a href="Pset_DiscreteAccessoryTypeRailPad.html">Pset_DiscreteAccessoryTypeRailPad</a>
-                        (only applies to <code>RAILPAD)
-                    </code></li>
-<li>
-                        <a href="Pset_DiscreteAccessoryTypeSoundAbsorption.html">Pset_DiscreteAccessoryTypeSoundAbsorption</a>
-                        (only applies to <code>SOUNDABSORPTION)
-                    </code></li>
-<li>
-                        <a href="Pset_SpringTensioner.html">Pset_SpringTensioner</a>
-                        (only applies to <code>TENSIONINGEQUIPMENT)
-                    </code></li>
-<li>
-                        <a href="Pset_DiscreteAccessoryTypeTensioningEquipment.html">Pset_DiscreteAccessoryTypeTensioningEquipment</a>
-                        (only applies to <code>TENSIONINGEQUIPMENT)
-                    </code></li>
-<li>
-                        <a href="Pset_DiscreteAccessoryDiagonalTrussConnector.html">Pset_DiscreteAccessoryDiagonalTrussConnector</a>
+                        <a href="Pset_DiscreteAccessoryStandardFixingPlate.html">Pset_DiscreteAccessoryStandardFixingPlate</a>
                     </li>
-<li>
-                        <a href="Pset_DiscreteAccessoryTypeCableArranger.html">Pset_DiscreteAccessoryTypeCableArranger</a>
-                        (only applies to <code>CABLEARRANGER)
-                    </code></li>
-<li>
-                        <a href="Pset_BalanceWeightTensionerDesignCriteria.html">Pset_BalanceWeightTensionerDesignCriteria</a>
-                        (only applies to <code>TENSIONINGEQUIPMENT)
-                    </code></li>
 <li>
                         <a href="Pset_DiscreteAccessoryTypeBracket.html">Pset_DiscreteAccessoryTypeBracket</a>
                         (only applies to <code>BRACKET)
                     </code></li>
 <li>
-                        <a href="Pset_DiscreteAccessoryCornerFixingPlate.html">Pset_DiscreteAccessoryCornerFixingPlate</a>
-                    </li>
+                        <a href="Pset_DiscreteAccessoryTypeCableArranger.html">Pset_DiscreteAccessoryTypeCableArranger</a>
+                        (only applies to <code>CABLEARRANGER)
+                    </code></li>
 <li>
-                        <a href="Pset_DiscreteAccessoryTypeSlidingChair.html">Pset_DiscreteAccessoryTypeSlidingChair</a>
-                        (only applies to <code>SLIDINGCHAIR)
+                        <a href="Pset_DiscreteAccessoryTypeInsulator.html">Pset_DiscreteAccessoryTypeInsulator</a>
+                        (only applies to <code>INSULATOR)
                     </code></li>
 <li>
                         <a href="Pset_DiscreteAccessoryTypeLock.html">Pset_DiscreteAccessoryTypeLock</a>
                         (only applies to <code>LOCK)
                     </code></li>
 <li>
-                        <a href="Pset_SectioningDevice.html">Pset_SectioningDevice</a>
-                        (only applies to <code>INSULATOR)
-                    </code></li>
-<li>
                         <a href="Pset_DiscreteAccessoryTypeRailBrace.html">Pset_DiscreteAccessoryTypeRailBrace</a>
                         (only applies to <code>RAILBRACE)
                     </code></li>
 <li>
-                        <a href="Pset_DiscreteAccessoryEdgeFixingPlate.html">Pset_DiscreteAccessoryEdgeFixingPlate</a>
+                        <a href="Pset_DiscreteAccessoryTypeRailLubrication.html">Pset_DiscreteAccessoryTypeRailLubrication</a>
+                        (only applies to <code>RAIL_LUBRICATION)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryTypeRailPad.html">Pset_DiscreteAccessoryTypeRailPad</a>
+                        (only applies to <code>RAILPAD)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryTypeSlidingChair.html">Pset_DiscreteAccessoryTypeSlidingChair</a>
+                        (only applies to <code>SLIDINGCHAIR)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryTypeSoundAbsorption.html">Pset_DiscreteAccessoryTypeSoundAbsorption</a>
+                        (only applies to <code>SOUNDABSORPTION)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryTypeTensioningEquipment.html">Pset_DiscreteAccessoryTypeTensioningEquipment</a>
+                        (only applies to <code>TENSIONINGEQUIPMENT)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryTypeWaterBarrier.html">Pset_DiscreteAccessoryTypeWaterBarrier</a>
+                        (only applies to <code>WATER_BARRIER)
+                    </code></li>
+<li>
+                        <a href="Pset_DiscreteAccessoryWireLoop.html">Pset_DiscreteAccessoryWireLoop</a>
                     </li>
+<li>
+                        <a href="Pset_SectionInsulator.html">Pset_SectionInsulator</a>
+                        (only applies to <code>INSULATOR)
+                    </code></li>
+<li>
+                        <a href="Pset_SectioningDevice.html">Pset_SectioningDevice</a>
+                        (only applies to <code>INSULATOR)
+                    </code></li>
+<li>
+                        <a href="Pset_SpringTensioner.html">Pset_SpringTensioner</a>
+                        (only applies to <code>TENSIONINGEQUIPMENT)
+                    </code></li>
 </ul>
 </td>
 </tr>
@@ -1932,11 +1933,11 @@ Type Use Definition</p>
     6.3.3.4.7 Formal representation
 <a class="link" href="#6.3.3.4.7-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcDiscreteAccessoryType.html"><span class="tok-nc">IfcDiscreteAccessoryType</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcElementComponentType.html"><span class="tok-nc">IfcElementComponentType</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">PredefinedType</span> <span class="tok-o">:</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">;</span>
-<span class="tok-k">WHERE</span>
-<span class="tok-n">CorrectPredefinedType</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-n">PredefinedType</span> <span class="tok-o">&lt;&gt;</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">.</span><span class="tok-n">USERDEFINED</span><span class="tok-p">)</span> <span class="tok-nb">OR</span>
-<span class="tok-p">(</span><span class="tok-p">(</span><span class="tok-n">PredefinedType</span> <span class="tok-o">=</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">.</span><span class="tok-n">USERDEFINED</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span> <span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcElementType.html"><span class="tok-nc">IfcElementType</span></a><span class="tok-p">.</span><span class="tok-n">ElementType</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcElementComponentType.html"><span class="tok-nc">IfcElementComponentType</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">PredefinedType</span> <span class="tok-o">:</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">;</span>
+ <span class="tok-k">WHERE</span>
+	<span class="tok-n">CorrectPredefinedType</span> <span class="tok-o">:</span> <span class="tok-p">(</span><span class="tok-n">PredefinedType</span> <span class="tok-o">&lt;&gt;</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">.</span><span class="tok-n">USERDEFINED</span><span class="tok-p">)</span> <span class="tok-nb">OR</span>
+ <span class="tok-p">(</span><span class="tok-p">(</span><span class="tok-n">PredefinedType</span> <span class="tok-o">=</span> <a href="IfcDiscreteAccessoryTypeEnum.html"><span class="tok-nc">IfcDiscreteAccessoryTypeEnum</span></a><span class="tok-p">.</span><span class="tok-n">USERDEFINED</span><span class="tok-p">)</span> <span class="tok-nb">AND</span> <span class="tok-nb">EXISTS</span> <span class="tok-p">(</span><span class="tok-nb">SELF</span><span class="tok-o">\</span><a href="IfcElementType.html"><span class="tok-nc">IfcElementType</span></a><span class="tok-p">.</span><span class="tok-n">ElementType</span><span class="tok-p">)</span><span class="tok-p">)</span><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="6.3.3.4.8-References"></a>
     6.3.3.4.8 References
@@ -1948,19 +1949,19 @@ Type Use Definition</p>
 <div class="col-md-2 rightpanel">
 <div class="card fluid shadowed">
 <p>
-<button class="button primary" data-tf-iframe-props="title=Feedback on IFC 4.4" data-tf-opacity="100" data-tf-popup="PZ1VdVG9" data-tf-size="70">Provide feedback on IFC 4.4</button>
+<a class="button primary edit-github" href="https://github.com/buildingSMART/IFC4.x-development/blob/ifc4.4-main/docs/schemas/shared/IfcSharedComponentElements/Entities/IfcDiscreteAccessoryType.md"><span class="icon-edit inverse"></span> Edit on Github</a>
 </p>
 <p>
 <small>
-<span id="contributors">4 contributor(s):
-<img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="luz paz" class="contributor-icon" src="https://github.com/luzpaz.png?size=32" title="luz paz"/> </span><br/>
-<span id="last-change">Last change: <em>IFC PR replay base</em> by bSI-Bot on 2026-11-26T11:58:40Z</span>
+<span id="contributors">5 contributor(s):
+<img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="luz paz" class="contributor-icon" src="https://github.com/luzpaz.png?size=32" title="luz paz"/> </span><br/>
+<span id="last-change">Last change: <em>IFC PR replay base</em> by bSI-Bot on 2026-12-10T09:27:14Z</span>
 </small>
 </p>
 <p>
 <small>
-                            This is a preview version of the IFC specification where open 'Pull Requests' are being integrated into a temporary version. Therefore, the direct edit button that you might have seen on other editions is not available, but we invite you to provide feedback using the button above.
-                        </small>
+                            Is this page difficult to understand? <a href="https://github.com/buildingSMART/IFC4.x-development/issues/371">Let us know!</a>
+</small>
 </p>
 </div>
 <div class="card fluid shadowed hidden" id="section-navigation">
@@ -2023,7 +2024,7 @@ Type Use Definition</p>
         };
     </script>
 <script src="../assets/lib/feather-icons/feather.min.js"></script>
-<script src="//embed.typeform.com/next/embed.js"></script> <script async="" id="MathJax-script" src="../assets/lib/mathjax/tex-mml-svg.js"></script>
+<script async="" id="MathJax-script" src="../assets/lib/mathjax/tex-mml-svg.js"></script>
 <script src="../assets/js/app.js" type="text/javascript"></script>
 </body>
 </html>

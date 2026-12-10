@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<img src="../assets/img/IFC4x4-logo1.1-wide.png"/>
-<p class="header-title">IFC 4.4.0.0 build 20261126 (IFC4X4_PREVIEW_20261126)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.4.0.0 build 20261210 (IFC4X4_PREVIEW_20261210)
                             <small style="background-color: #fbb4ae;">⚠ Preview version - backwards incompatible changes are likely</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.12.3.2 <a href="IfcColourRgb.html">IfcColourRgb</a></h1>
+<h1>8.12.3.2 IfcColourRgb</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -512,12 +513,11 @@
 </div>
 </div>
 </aside>
-<div class="mvd search-skip" title="Included in Annotation 2D Geometry, Product Geometry Colour, Surface Tessellation Geometry">RV ⓘ</div>
-<div class="mvd search-skip" title="Included in Annotation 2D Geometry, Product Geometry Colour, Surface Tessellation Geometry">AbV ⓘ</div>
+<div class="mvd search-skip" title="Included in Annotation 2D Geometry, Product Geometry Colour, Surface Tessellation Geometry, Type Body Tessellated Geometry">RV ⓘ</div>
+<div class="mvd search-skip" title="Included in Annotation 2D Geometry, Product Geometry Colour, Surface Tessellation Geometry, Type Body Tessellated Geometry">AbV ⓘ</div>
 <h2><a class="anchor" id="8.12.3.2.1-Semantic-definition"></a>
     8.12.3.2.1 Semantic definition
 <a class="link" href="#8.12.3.2.1-Semantic-definition"><i data-feather="link"></i></a></h2>
-<p>{ .extDef}</p>
 <!-- end of short definition -->
 <aside class="aside-note"><mark>NOTE</mark> Definition according to ISO/CD 10303-46:1992
 A colour rgb as a subtype of colour specifications is defined by three colour component values for red, green, and blue in the RGB colour model.</aside><aside class="aside-note"><mark>NOTE</mark> In contrary to the usual value range of colour components being integer from 0...255, the definition from ISO10303-46 defines the colour components as real from 0.0 ... 1.0. Applications need to execute this conversion before populating the colour RGB values.</aside><aside class="aside-note"><mark>NOTE</mark> Corresponding STEP name: colour_rgb. The name attribute has been omitted, the data type for the red, green and blue parts is <em><a href="IfcNormalisedRatioMeasure.html">IfcNormalisedRatioMeasure</a></em>, that already includes the range restrictions for the values. Please refer to ISO/IS 10303-46:1994, p. 138 for the final definition of the formal standard.</aside><aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x2.</aside>
@@ -560,6 +560,13 @@ A colour rgb as a subtype of colour specifications is defined by three colour co
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.12.3.2.3-Attributes"></a>
     8.12.3.2.3 Attributes
 <a class="link" href="#8.12.3.2.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -654,10 +661,10 @@ A colour rgb as a subtype of colour specifications is defined by three colour co
     8.12.3.2.4 Formal representation
 <a class="link" href="#8.12.3.2.4-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcColourRgb.html"><span class="tok-nc">IfcColourRgb</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcColourSpecification.html"><span class="tok-nc">IfcColourSpecification</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">Red</span> <span class="tok-o">:</span> <a href="IfcNormalisedRatioMeasure.html"><span class="tok-nc">IfcNormalisedRatioMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">Green</span> <span class="tok-o">:</span> <a href="IfcNormalisedRatioMeasure.html"><span class="tok-nc">IfcNormalisedRatioMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">Blue</span> <span class="tok-o">:</span> <a href="IfcNormalisedRatioMeasure.html"><span class="tok-nc">IfcNormalisedRatioMeasure</span></a><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcColourSpecification.html"><span class="tok-nc">IfcColourSpecification</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">Red</span> <span class="tok-o">:</span> <a href="IfcNormalisedRatioMeasure.html"><span class="tok-nc">IfcNormalisedRatioMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Green</span> <span class="tok-o">:</span> <a href="IfcNormalisedRatioMeasure.html"><span class="tok-nc">IfcNormalisedRatioMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">Blue</span> <span class="tok-o">:</span> <a href="IfcNormalisedRatioMeasure.html"><span class="tok-nc">IfcNormalisedRatioMeasure</span></a><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.12.3.2.5-References"></a>
     8.12.3.2.5 References
@@ -674,19 +681,19 @@ A colour rgb as a subtype of colour specifications is defined by three colour co
 <div class="col-md-2 rightpanel">
 <div class="card fluid shadowed">
 <p>
-<button class="button primary" data-tf-iframe-props="title=Feedback on IFC 4.4" data-tf-opacity="100" data-tf-popup="PZ1VdVG9" data-tf-size="70">Provide feedback on IFC 4.4</button>
+<a class="button primary edit-github" href="https://github.com/buildingSMART/IFC4.x-development/blob/ifc4.4-main/docs/schemas/resource/IfcPresentationAppearanceResource/Entities/IfcColourRgb.md"><span class="icon-edit inverse"></span> Edit on Github</a>
 </p>
 <p>
 <small>
 <span id="contributors">4 contributor(s):
-<img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/> </span><br/>
-<span id="last-change">Last change: <em>IFC PR replay base</em> by bSI-Bot on 2026-11-26T11:58:40Z</span>
+<img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/> </span><br/>
+<span id="last-change">Last change: <em>IFC PR replay base</em> by bSI-Bot on 2026-12-10T09:27:14Z</span>
 </small>
 </p>
 <p>
 <small>
-                            This is a preview version of the IFC specification where open 'Pull Requests' are being integrated into a temporary version. Therefore, the direct edit button that you might have seen on other editions is not available, but we invite you to provide feedback using the button above.
-                        </small>
+                            Is this page difficult to understand? <a href="https://github.com/buildingSMART/IFC4.x-development/issues/371">Let us know!</a>
+</small>
 </p>
 </div>
 <div class="card fluid shadowed hidden" id="section-navigation">
@@ -727,7 +734,7 @@ A colour rgb as a subtype of colour specifications is defined by three colour co
         };
     </script>
 <script src="../assets/lib/feather-icons/feather.min.js"></script>
-<script src="//embed.typeform.com/next/embed.js"></script> <script async="" id="MathJax-script" src="../assets/lib/mathjax/tex-mml-svg.js"></script>
+<script async="" id="MathJax-script" src="../assets/lib/mathjax/tex-mml-svg.js"></script>
 <script src="../assets/js/app.js" type="text/javascript"></script>
 </body>
 </html>

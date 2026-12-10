@@ -13,11 +13,12 @@
 <div class="container">
 <div class="row">
 <header>
-<img src="../assets/img/IFC4x4-logo1.1-wide.png"/>
-<p class="header-title">IFC 4.4.0.0 build 20261126 (IFC4X4_PREVIEW_20261126)
+<div><img src="../assets/img/buildingSMART_RGB_IFC4_4_v4_transparent.png"/></div>
+<p class="header-title">IFC 4.4.0.0 build 20261210 (IFC4X4_PREVIEW_20261210)
                             <small style="background-color: #fbb4ae;">⚠ Preview version - backwards incompatible changes are likely</small>
 </p>
-<ul>
+<button aria-controls="header-menu" aria-expanded="false" aria-label="Toggle header menu" class="header-menu-toggle" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')" type="button">☰</button>
+<ul id="header-menu">
 <li>
 <select id="language-selector" onchange="setLanguagePreference(this.value)" style="border: none; background: none; color: inherit;">
 <option selected="" value="english-default">
@@ -275,7 +276,7 @@
 </nav>
 </div>
 <div class="col-md-8" id="main-content">
-<h1>8.4.3.3 <a href="IfcCurrencyRelationship.html">IfcCurrencyRelationship</a></h1>
+<h1>8.4.3.3 IfcCurrencyRelationship</h1>
 <aside class="aside-note search-skip" id="translations-aside">
 <div class="translation lang-arabic" style="display:none">
 <div>
@@ -520,9 +521,7 @@
 <!-- end of short definition -->
 <p>An <em><a href="IfcCurrencyRelationship.html">IfcCurrencyRelationship</a></em> is used where there may be a need to reference an <em><a href="IfcCostValue.html">IfcCostValue</a></em> in one currency to an <em><a href="IfcCostValue.html">IfcCostValue</a></em> in another currency. It takes account of fact that currency exchange rates may vary by requiring the recording the date and time of the currency exchange rate used and the source that publishes the rate. There may be many sources and there are different strategies for currency conversion (spot rate, forward buying of currency at a fixed rate).</p>
 <p>The source for the currency exchange is defined as an instance of <em><a href="IfcLibraryInformation.html">IfcLibraryInformation</a></em> that includes a name and a URL.</p>
-<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x2.</aside>
-<p>{ .change-ifc2x4}</p>
-<aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> Subtyped from <em><a href="IfcResourceLevelRelationship.html">IfcResourceLevelRelationship</a></em>, attribute order changed.</aside>
+<aside class="aside-history"><mark>HISTORY</mark> New entity in IFC2x2.</aside><aside class="aside-ifc4"><mark>IFC4-CHANGE</mark> Subtyped from <em><a href="IfcResourceLevelRelationship.html">IfcResourceLevelRelationship</a></em>, attribute order changed.</aside>
 <h2><a class="anchor" id="8.4.3.3.2-Entity-inheritance"></a>
     8.4.3.3.2 Entity inheritance
 <a class="link" href="#8.4.3.3.2-Entity-inheritance"><i data-feather="link"></i></a></h2>
@@ -548,6 +547,13 @@
 </ul>
 </li>
 </ol>
+<ul class="classes legend">
+<li class="legend-title">Legend:</li>
+<li class="abstract"><a></a>: Abstract entity</li>
+<li><a></a>: Instantiable entity</li>
+<li class="current"><a></a>: This entity</li>
+<li class="deprecated"><a></a>: Deprecated entity</li>
+</ul>
 <h2><a class="anchor" id="8.4.3.3.3-Attributes"></a>
     8.4.3.3.3 Attributes
 <a class="link" href="#8.4.3.3.3-Attributes"><i data-feather="link"></i></a></h2>
@@ -669,12 +675,12 @@
     8.4.3.3.4 Formal representation
 <a class="link" href="#8.4.3.3.4-Formal-representation"><i data-feather="link"></i></a></h2>
 <pre><code class="language-express pygments" data-highlighted="generator"><span class="tok-kd">ENTITY</span> <a href="IfcCurrencyRelationship.html"><span class="tok-nc">IfcCurrencyRelationship</span></a>
-<span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcResourceLevelRelationship.html"><span class="tok-nc">IfcResourceLevelRelationship</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
-<span class="tok-n">RelatingMonetaryUnit</span> <span class="tok-o">:</span> <a href="IfcMonetaryUnit.html"><span class="tok-nc">IfcMonetaryUnit</span></a><span class="tok-p">;</span>
-<span class="tok-n">RelatedMonetaryUnit</span> <span class="tok-o">:</span> <a href="IfcMonetaryUnit.html"><span class="tok-nc">IfcMonetaryUnit</span></a><span class="tok-p">;</span>
-<span class="tok-n">ExchangeRate</span> <span class="tok-o">:</span> <a href="IfcPositiveRatioMeasure.html"><span class="tok-nc">IfcPositiveRatioMeasure</span></a><span class="tok-p">;</span>
-<span class="tok-n">RateDateTime</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDateTime.html"><span class="tok-nc">IfcDateTime</span></a><span class="tok-p">;</span>
-<span class="tok-n">RateSource</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLibraryInformation.html"><span class="tok-nc">IfcLibraryInformation</span></a><span class="tok-p">;</span>
+ <span class="tok-k">SUBTYPE</span> <span class="tok-k">OF</span> <span class="tok-p">(</span><a href="IfcResourceLevelRelationship.html"><span class="tok-nc">IfcResourceLevelRelationship</span></a><span class="tok-p">)</span><span class="tok-p">;</span>
+	<span class="tok-n">RelatingMonetaryUnit</span> <span class="tok-o">:</span> <a href="IfcMonetaryUnit.html"><span class="tok-nc">IfcMonetaryUnit</span></a><span class="tok-p">;</span>
+	<span class="tok-n">RelatedMonetaryUnit</span> <span class="tok-o">:</span> <a href="IfcMonetaryUnit.html"><span class="tok-nc">IfcMonetaryUnit</span></a><span class="tok-p">;</span>
+	<span class="tok-n">ExchangeRate</span> <span class="tok-o">:</span> <a href="IfcPositiveRatioMeasure.html"><span class="tok-nc">IfcPositiveRatioMeasure</span></a><span class="tok-p">;</span>
+	<span class="tok-n">RateDateTime</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcDateTime.html"><span class="tok-nc">IfcDateTime</span></a><span class="tok-p">;</span>
+	<span class="tok-n">RateSource</span> <span class="tok-o">:</span> <span class="tok-nb">OPTIONAL</span> <a href="IfcLibraryInformation.html"><span class="tok-nc">IfcLibraryInformation</span></a><span class="tok-p">;</span>
 <span class="tok-kd">END_ENTITY</span><span class="tok-p">;</span></code></pre>
 <h2><a class="anchor" id="8.4.3.3.5-References"></a>
     8.4.3.3.5 References
@@ -686,19 +692,19 @@
 <div class="col-md-2 rightpanel">
 <div class="card fluid shadowed">
 <p>
-<button class="button primary" data-tf-iframe-props="title=Feedback on IFC 4.4" data-tf-opacity="100" data-tf-popup="PZ1VdVG9" data-tf-size="70">Provide feedback on IFC 4.4</button>
+<a class="button primary edit-github" href="https://github.com/buildingSMART/IFC4.x-development/blob/ifc4.4-main/docs/schemas/resource/IfcCostResource/Entities/IfcCurrencyRelationship.md"><span class="icon-edit inverse"></span> Edit on Github</a>
 </p>
 <p>
 <small>
-<span id="contributors">3 contributor(s):
-<img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/> </span><br/>
-<span id="last-change">Last change: <em>IFC PR replay base</em> by bSI-Bot on 2026-11-26T11:58:40Z</span>
+<span id="contributors">4 contributor(s):
+<img alt="bSI-Bot" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QkI8L3RleHQ+Cjwvc3ZnPg==" title="bSI-Bot"/><img alt="ArturTomczak" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+QVI8L3RleHQ+Cjwvc3ZnPg==" title="ArturTomczak"/><img alt="Thomas Krijnen" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+VEs8L3RleHQ+Cjwvc3ZnPg==" title="Thomas Krijnen"/><img alt="Dion Moult" class="contributor-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSIxNiIgZmlsbD0iIzljYTNhZiIvPgogIDx0ZXh0IHg9IjE2IiB5PSIxNiIKICAgICAgICB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIgogICAgICAgIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIgogICAgICAgIGZvbnQtc2l6ZT0iMTEiCiAgICAgICAgZm9udC13ZWlnaHQ9IjYwMCIKICAgICAgICBmaWxsPSJ3aGl0ZSI+RE08L3RleHQ+Cjwvc3ZnPg==" title="Dion Moult"/> </span><br/>
+<span id="last-change">Last change: <em>IFC PR replay base</em> by bSI-Bot on 2026-12-10T09:27:14Z</span>
 </small>
 </p>
 <p>
 <small>
-                            This is a preview version of the IFC specification where open 'Pull Requests' are being integrated into a temporary version. Therefore, the direct edit button that you might have seen on other editions is not available, but we invite you to provide feedback using the button above.
-                        </small>
+                            Is this page difficult to understand? <a href="https://github.com/buildingSMART/IFC4.x-development/issues/371">Let us know!</a>
+</small>
 </p>
 </div>
 <div class="card fluid shadowed hidden" id="section-navigation">
@@ -764,7 +770,7 @@ to
         };
     </script>
 <script src="../assets/lib/feather-icons/feather.min.js"></script>
-<script src="//embed.typeform.com/next/embed.js"></script> <script async="" id="MathJax-script" src="../assets/lib/mathjax/tex-mml-svg.js"></script>
+<script async="" id="MathJax-script" src="../assets/lib/mathjax/tex-mml-svg.js"></script>
 <script src="../assets/js/app.js" type="text/javascript"></script>
 </body>
 </html>
